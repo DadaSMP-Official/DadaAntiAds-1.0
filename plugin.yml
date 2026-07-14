@@ -1,0 +1,22 @@
+name: DadaAntiAds
+version: '1.0.0'
+main: it.dadasmp.antiads.DadaAntiAdsPlugin
+api-version: '1.20'
+author: DadaSMP
+description: Filtro automatico per link, inviti Discord e IP pubblicitari.
+depend: [ProtocolLib]
+loadbefore: [DadaChatFix]
+commands:
+  antiads:
+    description: Gestisce il filtro anti-pubblicita.
+    usage: /antiads <status|unmute|reload> [player]
+permissions:
+  dadaantiads.bypass:
+    description: Ignora il filtro anti-pubblicita.
+    default: op
+  dadaantiads.alerts:
+    description: Riceve gli avvisi del filtro.
+    default: op
+  dadaantiads.admin:
+    description: Gestisce il filtro.
+    default: op
